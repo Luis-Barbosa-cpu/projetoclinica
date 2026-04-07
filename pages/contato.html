@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Clínica L&L</title>
+    <link rel="stylesheet" href="../Styles/style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container nav-container">
+            <div class="logo"><span>+</span> Clínica L&L</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="especialidades.html">Especialidades</a></li>
+                    <li><a href="sobre.html">Sobre o Projeto</a></li>
+                    <li><a href="contato.html" class="highlight">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="contato.html" class="btn-agendar">Agendar Consulta</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Fale Conosco</h1>
+            <p>Agende sua consulta ou tire dúvidas sobre nossos sistemas.</p>
+        </div>
+    </div>
+
+    <section class="page-content">
+        <div class="container">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso! (Simulação)');">
+                <input type="text" placeholder="Seu Nome Completo" required>
+                <input type="email" placeholder="Seu E-mail" required>
+                <input type="tel" placeholder="Seu Telefone / WhatsApp" required>
+                <textarea placeholder="Como podemos ajudar?" required></textarea>
+                <button type="submit" class="btn-primary" style="width: 100%; border: none; font-size: 1.1rem;">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="../scripts/script.js"></script>
+</body>
+</html>
